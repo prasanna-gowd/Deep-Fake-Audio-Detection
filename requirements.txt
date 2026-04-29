@@ -1,0 +1,10 @@
+streamlit
+numpy
+pandas
+librosa
+matplotlib
+scikit-learn
+shap
+lime
+joblib
+xgboost
